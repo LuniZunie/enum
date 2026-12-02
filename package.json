@@ -1,0 +1,54 @@
+{
+    "name": "@lunizunie/enum",
+    "version": "1.0.0",
+    "description": "C-style enums for JavaScript: typed, scoped and flags enums with frozen, comparable members.",
+    "keywords": [
+        "enum",
+        "enumeration",
+        "flags",
+        "bitflags",
+        "bitmask",
+        "constants",
+        "c"
+    ],
+    "homepage": "https://github.com/LuniZunie/enum#readme",
+    "bugs": "https://github.com/LuniZunie/enum/issues",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/LuniZunie/enum.git"
+    },
+    "license": "MIT",
+    "author": "LuniZunie",
+    "main": "index.js",
+    "types": "index.d.ts",
+    "exports": {
+        ".": {
+            "import": {
+                "types": "./index.d.mts",
+                "default": "./index.mjs"
+            },
+            "require": {
+                "types": "./index.d.cts",
+                "default": "./index.js"
+            }
+        },
+        "./package.json": "./package.json"
+    },
+    "files": [
+        "index.js",
+        "index.mjs",
+        "index.d.ts",
+        "index.d.cts",
+        "index.d.mts"
+    ],
+    "sideEffects": false,
+    "engines": {
+        "node": ">=16.9"
+    },
+    "publishConfig": {
+        "access": "public"
+    },
+    "scripts": {
+        "test": "node --test"
+    }
+}
